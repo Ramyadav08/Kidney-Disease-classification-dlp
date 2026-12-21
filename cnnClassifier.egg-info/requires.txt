@@ -1,0 +1,17 @@
+tensorflow
+pandas
+dvc
+fastapi
+mlflow
+notebook
+numpy
+matplotlib
+seaborn
+python-box
+pyYaml
+tqdm
+ensure
+joblib
+types-PyYaml
+scipy
+gdown

@@ -1,0 +1,44 @@
+[2026-12-21 15:39:47,303: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-12-21 15:39:47,309: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-21 15:39:47,310: INFO: common: created directory at: artifacts]
+[2026-12-21 15:39:47,310: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-12-21 15:39:47,930: INFO: 3309311005: artifacts/data_ingestion/data.zip downloaded with the following info:
+Content-Type: text/html; charset=utf-8
+x-robots-tag: noindex, nofollow, nosnippet
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: Mon, 01 Jan 1990 00:00:00 GMT
+Date: Mon, 21 Dec 2026 10:09:47 GMT
+P3P: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+Report-To: {"group":"coop_viewer","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/viewer"}]}
+Cross-Origin-Opener-Policy: same-origin-allow-popups; report-to="coop_viewer"
+Content-Security-Policy: require-trusted-types-for 'script';report-uri https://csp.withgoogle.com/csp/docs-tt
+reporting-endpoints: default="/file/d/1vXzWyqzEVjBOKXr1UseP5oCGkAUzteGv/web-reports?bl=apps-fileview.texmex_20261214.07_p4&app=15&clss=1&os=1&context=eJwV1XlcD_YfB_D69v1-XnRfUqL6lu5S365vxzepRGbaT6FLKh0qXd9K2a85NpufY4jcjMjMMZaw5djMlrs2ss2MjUJNUTk7lH4vfzwf7_Px_vet3W2ze1isxhGdWI1X5Kwbq1FtGKvh6h6rke_SISmlmJbnkkSaMvWFZDqdUrySnKfjH7-SnKE983skB0k7s1diTA9W9Uo6qPRqn2QxORr3Szyopapf0k6_DL2V_EE2Y4YkTjTswyGJIT2s1tR6QmYXJFpWtGu5ltZ-2vtIS-sQXRwu1fqFVm1RSTdQoX-wdCFN3RIsjSGRPUGqTyWRodKPyH1qqNSXQj4Kk06mvMJw6QK6VBou_ZVqvwmXnqbPToZL15BhToTUnFaqI6TrKfKHCOl_yLCNfdroO0m6k67Oj5Q20TKTKdLV78TsllXSzu92y_bRzK5qWRKditovO0_u1gdkvtTldljWQ_FRh2WpFOV4VDaLmuYelf1FL8c_kQ3Qlp-eyHaTUfxTmQXd3P5Udoci_9IR0yimX0fEUb2BnmigwDo9EUZBj_VEOK3u0BMV1JhpIJro910G4m9acdBQrKF1hwzFRrrhbCRu05laI_Ez1QcZiyvkGGEsPCjohLEIpzKliXDzNxFac02EDrXcNRXtdP3DEeJPurbHTNyksrtmYgkZW40Uo97RMBe2dMzGXJyiy0fMxXWacdlczKb3qy3EDDq-apQ4Q245lsKH1MstRSnFVViKFDr-yWhRR1fqR4sbtCzTWqwgySkboU1rTeSiku5Vy0Ub6bXIxQhyc7MVPqRcbitC6MEKW9FB09_ainhq3T5WdJLGN_aibqyD-JEW_uMowqRO4j26IHMSjRSmz5pGGzkJOW2gLXS01Ul8S5ZfBwk7OncsSNTTXWqmR7VBop1uHWePHMxV4v5ilWillksq0UZbNweLKmpbNF48IU1FiBDkWh8iPKm4foIop8a-CaKJ_L4IFeMpvj1UpFJVcbg4QCc-CRdn6diIieIUrSuaKDbSAvcIYeYdISzp2tJJ4ib575skJpB_yWQxgfS_nizMKPPWA1Hz_IE4Sc7vPRTjaOu_D8UX5FH-SPjQsnOPxApaRxtpB1WRRWersCLl1DYRQg-_axOPKfFym0ghvS__FSNoYdxjsYj8Eh6LINpf81gcpv197eIo_WDUIS7SIkWHWEadWR3ih4yn4iLFD-8Uc0hrTKcYRitVnWI9uc3qFArKv90prnt3id8p9USXyCYfebdQUcyxZyJO9VykkDL6hQihgGMvRSgFjHslQmgyTaOZlEhqKqMl9Nk7na_Eanr952vxhs5e7BH1NPpqjxhL3dd6RC-Nvdcj3Ojn1h5xjS5a94prVN3fKw6TBfqEnDx0-4SSGuz6xQ1SXOoXfpReNCBy6V7tgGgjbctBYUC3vhoU98jq5KBwoMamQdH0jtdbcejKW1FL28M1sJeyP9VAPgW_1EAEWfZpwI6m79VEPM0Y1MTKQAnW0ooPtVBBlu8J2FC5yTB8TJcjh6GR5uUMRx7Jh2vDmT4J0MYq8inXRgDprdHGCEpv08Z8WrFRB2tJ_oUOFNRwTQc3yMFbF27kMMRIs4r0kEjbHPSxh3Jd9FFCA236kP6rD2WMAYJJq8sAOtRnY4ghCmg0xCFbI7z0MMIshRHm0HraSv-NNsJSCp9rhEh6epV71GNtggFSpJnAjzq_NsVLqrM2w4-05pAZNtFMk5FIIhvvkXCiQ5HmqKXUo-bIpOCJFoigzjILvCbbfRZwJKeMUXCnB9-NQge91zIK0TT_9SioKTLXEtNoldVobKBJI8fgjN0Y_EhXM8fgV1rvaYXNlNxshXRqvWONTsqT2KCIpkttEEdltjZYRCuf2mAt6QbIYUp5IXIsoOgpcvj0y6GiuTq2yKH1xrbYTAfH2aKG2v9niy6a-aEdkujOWzs0U8W8sdhEFTcZ6Ts6S59L7LGRAq3sEULZ5-2RT0-b7PGKNvxhjy0kOe4A0NZGB1TRdrUjdtPURkfEUOdNR7ymuZ5OyCLHXie40eZPnbGDbq93xj-0cZ8zdlLBWWeUUdItZ8ylGS-dEU96_c4wpsp8F-ygB2oXTNjvggiqe-iC72nDgAu208d-rmgPdUUX_bzPFVcoReEG38duCKSi4e4oowfa7qj0c8c2wmR3THEehyjK2jkOedTj5YEBep3uiTf0vNkT_VTY4Qm88YQB9Zgp8JZueilwh7ynKKCigs0KlFLP9woMUfpjBebT4RcK_NyjwGVqNfNCB3X7eKGXvrjuhb00p9kLGZTk7410mr7YG7PI6ZoPPKn5oQ963_hAY8AHM_V8kUj6Br4wpXy5L0ooOtcXCfQTXaL2Sl90U-glX0yi8L98EUmn7fxwnnba-2Ev1aj9oNzhhzFf-sGO2i_4oYtCNZWYRAu1lVhETi5KeFBJtBLlZH5QCSuyrFPChl68UKKP-t8qMUR29v4wVPhjBCm9_KEi7SB_GFF-hD9KKGeOPwrJMc8fHvTVAX8Me-SPic_8ceSFP9o0AvCUDMcHwJy8lwQgkNSdAaiaHYj9pJ8aCFOavi8QsaRuCkTDs0DUTglCHU3OCcL7dGJrEE5R_cEgXKMr3wbhBlmNUMGBeuUqDFJNmgp1NFSsgrREBZvfVLAn079VsKAtrSrspkRZMNJoq2UwqqjCgzllBQdDY2YwZBTSGYuJpHoZizAKnBeHMFpQHoeer-IwQLMOxCGRGg7H4Tcaqo2DyfE47DgdhyoKbIjDkhtx-B_pvoyD64h4bLCNR4gyHhPpCOmWxcOIcr-Mh5o0T8dDm0ZfiYct9XfGQ9oVj2rdBBygb_QTcILCkxMQSRWLE7CZCpcmYAEtup2AZeT1VwKMTRNhTrODE5FKRbSQjE4lYiR91JeIZMvZcPt1Nryp1jwJvTRI412TMJES3ZKQShaJSZDTRXUSGijzZhJOGM7BWfKdOgfdZ-fgFQ2_Pwf6FGWTjBjyS05GEP27IBndFLYhGZPfuZeM9ymKYujT-8lYS2-6kqHVnYzoZ8mIpXKnFCylJ8EpeE5lG1KwhD6qTsGnNPbvFLjQjs4U7KFDVEPfPk_BWbrol4oGOlKYilq6sC4VV6nj71Q8o3stqXhITf2puEVlm-ZiES2nz2kT7aCax3NRR8IiDToUGpKGSbRgShrKKSMqDXlk_UEaHOkm3aGPp6dhJfWRZnQadlWmIfhRGsJI81kaQDV9afiWfFPTEUy9mekYpDur03GfTPemw5K-_C0dh-jok3ScoGkv0hFDwzwyYEj50zJQTOs_yMBm2vWfDFRTbEYGZtPoeRmQU_OFDLTRpeYMNNBWg0zcpQPWmThGJ9WZOEfWlZlIu5OJApLtnwdd-sA8CzNpl2sWqmn6hCzMovf3ZiGattVwRpPPZWEadXRnoZvuSbPxiE5ZZ-McRXpkI4p-r8zGHbLalg17WrorG8vJIzsHvmRxLAdyqr-eA5l8PrTJIGc-TGnB4Hzc1c5FC61zz8VQWC4iD-ciin4KzMMlWp2QjwraPLIAu2jtmAJspHJ5AZaSzKcAOrR_RgFqKDClABMotrYAsynzQgHy6eTVApyhbXd5h9J1Cvm7C7G7pBA3Pi_EHzRjbSES6KuGQhyhnXZq7KGjU9VYEafGGqpbqMb31P9fNSTlanxdqUbEdjWmkuZ5NUDx_6iRaFKEVNq0qgg7aOLnRZhC5hVFsKGlm4rwGb22LYbErhgnXYtxmsyqimFLt_cV4x-SnCkGKCiqBCsaS7CGmrVK0UqLi0qxjCKfl-J-YxnayFh3WMer6tvC8HJry3PJKOms7IwyW7vUwsJi98zs3IxSluNKMhbmZSxM9vL08lN4KXzGeSqTC33-Dzm8p0Q&build-label=apps-fileview.texmex_20261214.07_p4&imp-sid=COXU__Wg5JgDFebGcwQd-nMDcw&is-cached-offline=false"
+document-policy: include-js-call-stacks-in-crash-reports
+Referrer-Policy: origin
+Server: ESF
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Set-Cookie: NID=CuQBCAESlgEBktb8T0xFQRmQFRw63diedpe1JaLUX3fVupxcWe2hil9yTu-sBxOeZPY94j3JYyt_AUFJf3zN-X5ODmFYM6NNJZhO2IbLWFILJ6GdAtpIowfUSaGTYt6H6_RUP7u-sfWLcaLGNEwPV8nJOZCmN6QnKC1QPjjFHUjwyIuyYDGVv-HZKcKWJgarHsiF8AIou4ldsFzEuKooATJFAUbWjh9GvzmSxD5iIaB8TZ6kAv17iemRtU3Gz8m-7NTbbS--nzw9XO-D1lch5mK3I3-m8kYqgA305t_FErMzmZYWrW4P; expires=Tue, 22-Jun-2027 10:09:47 GMT; path=/; domain=.google.com; HttpOnly
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+Accept-Ranges: none
+Vary: Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site,Accept-Encoding
+Connection: close
+Transfer-Encoding: chunked
+
+]
+[2026-12-21 15:43:05,786: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-12-21 15:43:05,789: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-21 15:43:05,789: INFO: common: created directory at: artifacts]
+[2026-12-21 15:43:05,790: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-12-21 15:43:35,093: INFO: 824555307: artifacts/data_ingestion/data.zip downloaded from Google Drive]
+[2026-12-21 16:10:37,863: INFO: main: >>>>>> Data Ingestion Stage started <<<<<]
+[2026-12-21 16:10:37,864: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2026-12-21 16:10:37,866: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-21 16:10:37,867: INFO: common: created directory at: artifacts]
+[2026-12-21 16:10:37,867: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-12-21 16:11:07,019: INFO: data_ingestion: artifacts/data_ingestion/data.zip downloaded from Google Drive]
+[2026-12-21 16:11:12,241: INFO: main: >>>>>> Data Ingestion Stage completed <<<<<
+
+x==========x]
