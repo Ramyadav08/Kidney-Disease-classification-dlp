@@ -1,1 +1,8 @@
-key: value
+AUGMENTATION: True            # create rotated/zoomed/flipped copies of training images to reduce overfitting
+IMAGE_SIZE: [224, 224, 3]     # height, width, color channels (RGB); the size VGG16 was trained on
+BATCH_SIZE: 16                # images processed before each weight update
+INCLUDE_TOP: False            # drop VGG16's 1000-class layers so we can add our own
+EPOCHS: 1                     # full passes over the training data (1 is only for a test run)
+CLASSES: 2                    # output categories: Normal and Tumor
+WEIGHTS: imagenet             # start from weights pretrained on ImageNet (transfer learning)
+LEARNING_RATE: 0.01           # size of each weight update
