@@ -1,6 +1,6 @@
 from src.cnnClassifier.utils.common import create_directories,read_yaml
 from src.cnnClassifier.constants import *
-from src.cnnClassifier.entities.congit_entity import (DataIngestionConfig,BaseModelConfig)
+from src.cnnClassifier.entities.congit_entity import (DataIngestionConfig,BaseModelConfig,TrainingConfig)
 
 
 
@@ -40,6 +40,24 @@ class ConfigurationManager:
             params_classes=self.params.CLASSES
         )
         return base_model_config
+    
+    
+    def get_training_config(self)->TrainingConfig:
+        config=self.config.training
+        create_directories([config.root_dir])
+        
+        training_model_config=TrainingConfig(
+            root_dir=Path(config.root_dir),
+            trained_model_path=Path(config.trained_model_path),
+            updated_base_model_path=Path(self.config.preprare_base_model.updated_base_model_path),
+            training_data=Path(self.config.data_ingestion.unzip_dir) / "CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone",
+            params_epochs=self.params.EPOCHS,
+            params_batch_size=self.params.BATCH_SIZE,
+            params_is_augmentation=self.params.AUGMENTATION,
+            params_image_size=self.params.IMAGE_SIZE,
+            params_learning_rate=self.params.LEARNING_RATE
+        )
+        return training_model_config
     
     
     
