@@ -1,0 +1,6 @@
+{
+    "loss": 8.09062671661377,
+    "accuracy": 0.6900067925453186,
+    "tumor_precision": 0.0,
+    "tumor_recall": 0.0
+}

@@ -1,6 +1,6 @@
-from src.cnnClassifier.utils.common import create_directories,read_yaml
+from src.cnnClassifier.utils.common import create_directories,read_yaml,save_json
 from src.cnnClassifier.constants import *
-from src.cnnClassifier.entities.congit_entity import (DataIngestionConfig,BaseModelConfig,TrainingConfig)
+from src.cnnClassifier.entities.congit_entity import (DataIngestionConfig,BaseModelConfig,TrainingConfig,DataModelEvaluationConfig)
 
 
 
@@ -58,6 +58,22 @@ class ConfigurationManager:
             params_learning_rate=self.params.LEARNING_RATE
         )
         return training_model_config
+    
+    
+    def get_evulation_config(self)->DataModelEvaluationConfig:
+        config=self.config.training
+        create_directories([config.root_dir])
+        
+        evulation_model_config=DataModelEvaluationConfig(
+            model_path=Path(config.trained_model_path),
+            training_data=Path(self.config.data_ingestion.unzip_dir) / "CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone",
+            params_batch_size=self.params.BATCH_SIZE,
+            params_image_size=self.params.IMAGE_SIZE,
+            mlflow_uri= "https://dagshub.com/ramrekhayadav64/Kidney-Disease-classification-dlp.mlflow",
+            all_params=self.params
+        )
+        return evulation_model_config
+    
     
     
     

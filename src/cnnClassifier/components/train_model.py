@@ -28,7 +28,7 @@ class Train_Model:
     def train_valid_generator(self):
 
         datagenerator_kwargs = dict(
-            rescale=1./255,
+            preprocessing_function=tf.keras.applications.vgg16.preprocess_input,
             validation_split=0.20
         )
 
@@ -77,12 +77,21 @@ class Train_Model:
         self.steps_per_epoch = self.train_generator.samples // self.train_generator.batch_size
         self.validation_steps = self.valid_generator.samples // self.valid_generator.batch_size
 
+        # give the rarer class (Tumor) more weight so it is not ignored
+        labels = self.train_generator.classes
+        class_weight = {
+            i: len(labels) / (self.train_generator.num_classes * (labels == i).sum())
+            for i in range(self.train_generator.num_classes)
+        }
+        logger.info(f"class weights: {class_weight}")
+
         self.model.fit(
             self.train_generator,
             epochs=self.config.params_epochs,
             steps_per_epoch=self.steps_per_epoch,
             validation_steps=self.validation_steps,
             validation_data=self.valid_generator,
+            class_weight=class_weight,
             
         )
 

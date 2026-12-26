@@ -34,3 +34,13 @@ class TrainingConfig:
     params_is_augmentation: bool
     params_image_size: list
     params_learning_rate: float
+    
+    
+@dataclass
+class DataModelEvaluationConfig:
+    model_path: Path
+    training_data: Path
+    all_params:dict
+    mlflow_uri: str
+    params_image_size: list
+    params_batch_size: int

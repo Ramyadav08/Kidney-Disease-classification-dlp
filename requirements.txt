@@ -15,4 +15,6 @@ joblib
 types-PyYaml
 scipy
 gdown
+python-dotenv
+scikit-learn
 -e .
